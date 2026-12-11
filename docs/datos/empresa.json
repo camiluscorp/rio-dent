@@ -1,0 +1,35 @@
+{
+  "nombre": "Rio Dent",
+  "nombreCompleto": "Rio Dent - Consultorios Dentales Asociados",
+  "especialidad": "Odontología Integral",
+  "eslogan": "Cuidamos tu salud, transformamos tu sonrisa.",
+  "logo": "imagenes/logos/logo-rio-dent.webp",
+  "imagenPortada": "imagenes/portada/portada.webp",
+  "imagenNosotros": "imagenes/portada/nosotros.webp",
+  "descripcionCorta": "Atención odontológica integral, profesional y personalizada para ti y toda tu familia.",
+  "descripcion": "Somos un equipo de profesionales comprometidos con el cuidado de tu salud bucal, brindando una atención cercana y personalizada.",
+  "historia": "Rio Dent nace con el propósito de ofrecer servicios odontológicos integrales, orientados al bienestar de nuestros pacientes y sus familias.",
+  "mision": "Brindar servicios odontológicos de calidad, promoviendo la salud y el bienestar de nuestros pacientes.",
+  "vision": "Ser un referente en atención odontológica integral, destacándonos por nuestro compromiso y profesionalismo.",
+  "valores": [
+    "Responsabilidad",
+    "Confianza",
+    "Profesionalismo",
+    "Calidad",
+    "Compromiso"
+  ],
+  "beneficios": [
+    {
+      "titulo": "Atención integral",
+      "icono": "HeartPulse"
+    },
+    {
+      "titulo": "Trato personalizado",
+      "icono": "HeartHandshake"
+    },
+    {
+      "titulo": "Profesionalismo",
+      "icono": "ShieldCheck"
+    }
+  ]
+}

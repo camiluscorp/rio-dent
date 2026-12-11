@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Recepción",
+    "descripcion": "Un espacio cómodo y acogedor.",
+    "imagen": "imagenes/instalaciones/recepcion.webp",
+    "orden": 1,
+    "activo": true
+  },
+  {
+    "id": 2,
+    "titulo": "Consultorios",
+    "descripcion": "Espacios destinados a la atención odontológica.",
+    "imagen": "imagenes/instalaciones/consultorio.webp",
+    "orden": 2,
+    "activo": true
+  },
+  {
+    "id": 3,
+    "titulo": "Equipamiento",
+    "descripcion": "Equipamiento para el cuidado de tu salud bucal.",
+    "imagen": "imagenes/instalaciones/equipamiento.webp",
+    "orden": 3,
+    "activo": true
+  }
+]

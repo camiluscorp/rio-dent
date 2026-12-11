@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "dias": "Lunes a viernes",
+    "horaApertura": "10:00",
+    "horaCierre": "13:00",
+    "cerrado": false,
+    "orden": 1
+  },
+  {
+    "id": 2,
+    "dias": "Sábados",
+    "horaApertura": "10:00",
+    "horaCierre": "14:00",
+    "cerrado": false,
+    "orden": 2
+  },
+  {
+    "id": 3,
+    "dias": "Domingos",
+    "horaApertura": "",
+    "horaCierre": "",
+    "cerrado": true,
+    "orden": 3
+  }
+]
