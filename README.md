@@ -20,6 +20,7 @@ Sitio web corporativo de odontología integral, desarrollado con React, TypeScri
 - [Administración de contenidos](#administración-de-contenidos)
 - [Imágenes y diseño](#imágenes-y-diseño)
 - [Compilación y ejecución local](#compilación-y-ejecución-local)
+- [Publicación del demo en GitHub desde docs](#publicación-del-demo-en-github-desde-docs)
 - [Mantenimiento y solución de problemas](#mantenimiento-y-solución-de-problemas)
 
 ## Características
@@ -104,6 +105,8 @@ Estructura de referencia de los archivos principales desarrollados; no represent
 
 ```text
 rio-dent/
+├── docs/                 # Compilación publicada del demo
+├── dist/                 # Salida local de npm run build
 ├── public/
 │   ├── datos/
 │   │   ├── empresa.json
@@ -428,6 +431,55 @@ Abrir desde el celular la URL de red que indique Vite. Detener el servidor con `
 
 No se define todavía una infraestructura de producción ni se modifica la configuración de despliegue existente.
 
+## Publicación del demo en GitHub desde `docs`
+
+El demo utiliza la carpeta `docs/` del repositorio como origen de publicación. Este procedimiento no corresponde al despliegue oficial en producción.
+
+Desde la raíz del proyecto, ejecutar:
+
+```bash
+npm run lint && npm run build
+```
+
+Una vez finalizada correctamente la compilación, copiar **el contenido** de `dist/` a `docs/`, no la carpeta `dist` completa. En macOS o Linux:
+
+```bash
+mkdir -p docs
+rsync -av --delete dist/ docs/
+```
+
+**Importante:** `--delete` elimina de `docs/` los archivos que ya no existen en `dist/`. Utilizarlo únicamente si `docs/` está dedicada a la compilación del demo. No guardar documentación manual ni otros archivos independientes allí.
+
+La estructura resultante debe ser similar a:
+
+```text
+rio-dent/
+├── dist/
+└── docs/
+    ├── index.html
+    ├── assets/
+    ├── datos/
+    └── imagenes/
+```
+
+El archivo de entrada debe quedar en `docs/index.html`, no en `docs/dist/index.html`.
+
+Si el demo se publica bajo `/rio-dent/`, comprobar que `vite.config.ts` conserva la base correspondiente (`base: "/rio-dent/"`). No cambiarla si la configuración actual ya funciona.
+
+Publicar los cambios en GitHub:
+
+```bash
+git add docs/
+git commit -m "build: actualiza demo de Rio Dent"
+git push origin main
+```
+
+Incluir también los archivos fuente modificados en el commit cuando corresponda. Si la rama de publicación no es `main`, utilizar la rama configurada en el repositorio.
+
+En GitHub, verificar en **Settings → Pages → Build and deployment** que el origen sea **Deploy from a branch**, con la rama correspondiente y la carpeta **/docs**. Si ya está configurado, no es necesario repetir este paso. Comprobar el resultado una vez finalizada la publicación.
+
+Repetir la compilación y la copia a `docs/` cada vez que se modifiquen componentes, JSON, imágenes o estilos. No editar directamente los archivos compilados: los cambios deben realizarse en `src/` o `public/`.
+
 ## Mantenimiento y solución de problemas
 
 ### Actualización de contenido
@@ -436,7 +488,8 @@ No se define todavía una infraestructura de producción ni se modifica la confi
 2. Probar localmente con `npm run dev`.
 3. Ejecutar `npm run lint` y `npm run build`.
 4. Comprobar el resultado con `npm run preview`.
-5. Registrar los cambios en el control de versiones cuando corresponda.
+5. Si se actualiza el demo, copiar la compilación a `docs/` siguiendo el procedimiento anterior.
+6. Registrar los cambios en el control de versiones cuando corresponda.
 
 ### Problemas frecuentes
 
