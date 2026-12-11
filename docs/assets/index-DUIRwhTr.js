@@ -146,20 +146,64 @@ Error generating stack: `+e.message+`
                 relative aspect-[5/4] w-full
                 rounded-3xl object-cover
                 shadow-xl lg:aspect-[6/5]
-              `,prioritaria:!0})]})]})})]})}var Et={Activity:me,Baby:be,CalendarDays:Se,Clock:Oe,Grid3X3:Me,HeartHandshake:Pe,HeartPulse:Ie,Mail:He,MapPin:We,Phone:Xe,ShieldCheck:et,ShieldPlus:nt,Smile:D,Sparkles:it,Stethoscope:ot,UserRound:ut,Users:ft};function Dt({nombre:e,tamano:t=24,clase:n=``,grosor:r=1.8}){let i=Et[e]||T;return(0,O.jsx)(i,{size:t,strokeWidth:r,className:n,"aria-hidden":`true`})}function Ot({beneficios:e}){return e.length===0?null:(0,O.jsx)(`section`,{"aria-label":`Beneficios de Rio Dent`,className:`bg-primario-oscuro py-7`,children:(0,O.jsx)(bt,{children:(0,O.jsx)(`div`,{className:`
-            grid grid-cols-1 gap-6
-            sm:grid-cols-3
+              `,prioritaria:!0})]})]})})]})}var Et={Activity:me,Baby:be,CalendarDays:Se,Clock:Oe,Grid3X3:Me,HeartHandshake:Pe,HeartPulse:Ie,Mail:He,MapPin:We,Phone:Xe,ShieldCheck:et,ShieldPlus:nt,Smile:D,Sparkles:it,Stethoscope:ot,UserRound:ut,Users:ft};function Dt({nombre:e,tamano:t=24,clase:n=``,grosor:r=1.8}){let i=Et[e]||T;return(0,O.jsx)(i,{size:t,strokeWidth:r,className:n,"aria-hidden":`true`})}function Ot({beneficios:e}){return e.length===0?null:(0,O.jsx)(`section`,{"aria-label":`Beneficios de Rio Dent`,className:`
+        bg-crema
+        py-4
+        sm:bg-primario-oscuro
+        sm:py-7
+      `,children:(0,O.jsx)(bt,{children:(0,O.jsx)(`div`,{className:`
+            grid
+            grid-cols-3
+            gap-y-4
+            sm:gap-6
           `,children:e.map((e,t)=>(0,O.jsxs)(`div`,{className:`
-                flex items-center justify-center
-                gap-4 text-white
-                sm:flex-col lg:flex-row
+                flex
+                min-w-0
+                flex-col
+                items-center
+                justify-center
+                gap-2
+                px-1
+                py-1
+                text-primario-oscuro
+
+                ${t%3==0?``:`border-l border-primario-claro`}
+
+                sm:border-0
+                sm:gap-4
+                sm:px-0
+                sm:py-0
+                sm:text-white
+
+                lg:flex-row
               `,children:[(0,O.jsx)(`div`,{className:`
-                  flex h-12 w-12 shrink-0
-                  items-center justify-center
-                  rounded-full bg-white/15
-                `,children:(0,O.jsx)(Dt,{nombre:e.icono,tamano:27,grosor:1.6})}),(0,O.jsx)(`p`,{className:`
-                  text-sm font-semibold
-                  sm:text-center
+                  flex
+                  h-9
+                  w-9
+                  shrink-0
+                  items-center
+                  justify-center
+
+                  sm:h-12
+                  sm:w-12
+                  sm:rounded-full
+                  sm:bg-white/15
+
+                  [&_svg]:h-7
+                  [&_svg]:w-7
+                  sm:[&_svg]:h-6
+                  sm:[&_svg]:w-6
+                `,children:(0,O.jsx)(Dt,{nombre:e.icono})}),(0,O.jsx)(`span`,{className:`
+                  text-center
+                  text-[11px]
+                  leading-tight
+                  font-semibold
+
+                  min-[380px]:text-xs
+
+                  sm:text-sm
+                  sm:leading-normal
+                  lg:text-left
                 `,children:e.titulo})]},`${e.titulo}-${t}`))})})})}function kt({etiqueta:e,titulo:t,descripcion:n}){return(0,O.jsxs)(`div`,{className:`mx-auto mb-12 max-w-3xl text-center`,children:[e&&(0,O.jsx)(`p`,{className:`
             mb-3 text-xs font-semibold
             uppercase tracking-[0.22em]
