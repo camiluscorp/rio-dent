@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nombre": "Dra. Valeria Mendoza",
+    "especialidad": "Odontología general",
+    "experiencia": 12,
+    "descripcion": "Profesional dedicada a la prevención y al cuidado integral de la salud bucal.",
+    "foto": "imagenes/personal/valeria-mendoza.webp",
+    "orden": 1,
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Dr. Andrés Salazar",
+    "especialidad": "Ortodoncia",
+    "experiencia": 10,
+    "descripcion": "Especialista en tratamientos de alineación dental y corrección de la mordida.",
+    "foto": "imagenes/personal/andres-salazar.webp",
+    "orden": 2,
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Dra. Camila Herrera",
+    "especialidad": "Odontopediatría",
+    "experiencia": 8,
+    "descripcion": "Profesional especializada en el cuidado odontológico de niños y adolescentes.",
+    "foto": "imagenes/personal/camila-herrera.webp",
+    "orden": 3,
+    "activo": true
+  },
+  {
+    "id": 4,
+    "nombre": "Dr. Sebastián Torres",
+    "especialidad": "Endodoncia e implantología",
+    "experiencia": 11,
+    "descripcion": "Profesional dedicado a la conservación y restauración de piezas dentales.",
+    "foto": "",
+    "orden": 4,
+    "activo": true
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "modoDemostracion": true,
+  "secciones": {
+    "inicio": true,
+    "nosotros": true,
+    "servicios": true,
+    "personal": true,
+    "instalaciones": true,
+    "contacto": true,
+    "horarios": true
+  },
+  "funcionalidades": {
+    "whatsapp": true,
+    "redesSociales": true,
+    "mapa": true,
+    "agendamiento": false
+  },
+  "imagenes": {
+    "usuarioGenerico": "imagenes/personal/usuario-generico.svg",
+    "imagenGenerica": "imagenes/comunes/imagen-generica.svg"
+  }
+}

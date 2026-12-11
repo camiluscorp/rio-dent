@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nombre": "Odontología general",
+    "descripcionCorta": "Prevención y cuidado integral de tu salud bucal.",
+    "descripcion": "Evaluación, diagnóstico y tratamiento de problemas odontológicos, incluyendo limpiezas y restauraciones.",
+    "icono": "HeartPulse",
+    "imagen": "",
+    "orden": 1,
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Ortodoncia",
+    "descripcionCorta": "Alineación dental y corrección de la mordida.",
+    "descripcion": "Tratamientos orientados a mejorar la posición de los dientes y la funcionalidad de la mordida.",
+    "icono": "Grid3X3",
+    "imagen": "",
+    "orden": 2,
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Estética dental",
+    "descripcionCorta": "Armonía y estética para tu sonrisa.",
+    "descripcion": "Procedimientos odontológicos orientados a mejorar la apariencia de los dientes.",
+    "icono": "Sparkles",
+    "imagen": "",
+    "orden": 3,
+    "activo": true
+  },
+  {
+    "id": 4,
+    "nombre": "Implantes dentales",
+    "descripcionCorta": "Alternativas para recuperar piezas dentales.",
+    "descripcion": "Evaluación y tratamientos para la sustitución de piezas dentales ausentes.",
+    "icono": "ShieldPlus",
+    "imagen": "",
+    "orden": 4,
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "Endodoncia",
+    "descripcionCorta": "Tratamiento y conservación dental.",
+    "descripcion": "Tratamiento de conductos orientado a conservar piezas dentales cuando sea clínicamente posible.",
+    "icono": "Activity",
+    "imagen": "",
+    "orden": 5,
+    "activo": true
+  },
+  {
+    "id": 6,
+    "nombre": "Odontopediatría",
+    "descripcionCorta": "Cuidado dental para los más pequeños.",
+    "descripcion": "Atención odontológica preventiva y terapéutica para niños y adolescentes.",
+    "icono": "Baby",
+    "imagen": "",
+    "orden": 6,
+    "activo": true
+  },
+  {
+    "id": 7,
+    "nombre": "Periodoncia",
+    "descripcionCorta": "Cuidado y salud de las encías.",
+    "descripcion": "Prevención, diagnóstico y tratamiento de enfermedades de las encías y tejidos de soporte dental.",
+    "icono": "ShieldCheck",
+    "imagen": "",
+    "orden": 7,
+    "activo": true
+  },
+  {
+    "id": 8,
+    "nombre": "Cirugía oral",
+    "descripcionCorta": "Procedimientos quirúrgicos odontológicos.",
+    "descripcion": "Evaluación y realización de procedimientos quirúrgicos relacionados con la salud oral.",
+    "icono": "Stethoscope",
+    "imagen": "",
+    "orden": 8,
+    "activo": true
+  },
+  {
+    "id": 9,
+    "nombre": "Blanqueamiento dental",
+    "descripcionCorta": "Una sonrisa más luminosa.",
+    "descripcion": "Tratamientos profesionales orientados a mejorar la tonalidad dental, previa evaluación odontológica.",
+    "icono": "Smile",
+    "imagen": "",
+    "orden": 9,
+    "activo": true
+  }
+]

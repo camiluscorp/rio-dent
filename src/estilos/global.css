@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primario: #c59628;
+  --color-primario-oscuro: #92701c;
+  --color-primario-claro: #dcc487;
+
+  --color-gris-corporativo: #858585;
+  --color-gris-perla: #dde3e3;
+
+  --color-texto: #333333;
+  --color-texto-secundario: #666666;
+
+  --color-fondo: #ffffff;
+  --color-fondo-alterno: #f8f7f4;
+  --color-crema: #f4ebd6;
+
+  --font-titulos: "Montserrat Variable", sans-serif;
+  --font-cuerpo: "Inter Variable", sans-serif;
+}
+
+:root {
+  font-family: "Inter Variable", sans-serif;
+
+  color: #333333;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Montserrat Variable", sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  outline-offset: 4px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #c59628;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+dialog {
+  color: #333333;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+::selection {
+  background-color: #dcc487;
+  color: #333333;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f7f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c59628;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #92701c;
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 105px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
